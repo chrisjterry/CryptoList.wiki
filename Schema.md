@@ -20,6 +20,8 @@
 |--------------|:---------:|----------------------------------------|
 | `id`           |  integer  | not null, primary key                  |
 | `user_id`      |  integer  | not null, indexed, unique, foreign key |
+| `first_name`   |   string  | not null                               |
+| `last_name`    |   string  | not null                               |
 | `bio`          |   string  | not null                               |
 | `primary_role` |   string  | not null                               |
 | `location`     |   string  | not null                               |
@@ -101,11 +103,11 @@
 
 | column name | data type | details                        |
 |-------------|:---------:|--------------------------------|
-| id          |  integer  | not null, primary key          |
-| employee_id     |  integer  | not null, indexed, foreign key |
-| company_id  |  integer  | not null, indexed, foreign key |
-| created_at  |  datetime | not null                       |
-| updated_at  |  datetime | not null                       |
+| `id`          |  integer  | not null, primary key          |
+| `employee_id`     |  integer  | not null, indexed, foreign key |
+| `company_id`  |  integer  | not null, indexed, foreign key |
+| `created_at`  |  datetime | not null                       |
+| `updated_at`  |  datetime | not null                       |
 
 * index on `employee_id`
 * `employee_id` references `users`
@@ -127,3 +129,48 @@
 | `years_experience` |  integer  | not null                       |
 | `created_at`       |  datetime | not null                       |
 | `updated_at`       |  datetime | not null                       |
+
+* index on `owner_id`
+* `owner_id` references `users`
+* index on `company_id`
+* `company_id` references `company_profiles`
+
+## `applications`
+
+| column name  | data type | details                        |
+|--------------|:---------:|--------------------------------|
+| `id`           |  integer  | not null, primary key          |
+| `applicant_id` |  integer  | not null, indexed, foreign key |
+| `company_id`   |  integer  | not null, indexed, foreign key |
+| `note`         |    text   | not null                       |
+| `resume_link`  |   string  | not null                       |
+| `created_at`   |  datetime | not null                       |
+| `updated_at`   |  datetime | not null                       |
+
+* index on `applicant_id`
+* `applicant_id` references `users`
+* index on `company_id`
+* `company_id` references `company_profiles`
+
+## `icos`
+
+| column name     | data type | details                        |
+|-----------------|:---------:|--------------------------------|
+| `id`              |  integer  | not null, primary key          |
+| `owner_id`        |  integer  | not null, indexed, foreign key |
+| `company_id`      |  integer  | not null, indexed, foreign key |
+| `token_name`      |   string  | not null                       |
+| `description`     |   string  | not null                       |
+| `ico_link`        |   string  | not null                       |
+| `whitepaper_link` |   string  | not null                       |
+| `coins_offered`   |  integer  | not null                       |
+| `total_coins`     |  integer  | not null                       |
+| `start_date`      |    date   | not null                       |
+| `end_date`        |    date   | not null                       |
+| `created_at`      |  datetime | not null                       |
+| `updated_at`      |  datetime | not null                       |
+
+* index on `owner_id`
+* `owner_id` references `users`
+* index on `company_id`
+* `company_id` references `company_profiles`
