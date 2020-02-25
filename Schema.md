@@ -30,6 +30,7 @@
 | `updated_at`   |  datetime | not null                               |
 
 * index on `user_id, unique: true`
+* `user_id` references `users`
 
 ## `user_profile_experiences`
 
@@ -43,6 +44,7 @@
 | `updated_at`      |  datetime | not null                       |
 
 * index on `user_profile_id`
+* `user_profile_id` references `user_profiles`
 
 ## `user_profile_projects`
 
@@ -56,6 +58,7 @@
 | `updated_at`      |  datetime | not null                       |
 
 * index on `user_profile_id`
+* `user_profile_id` references `user_profiles`
 
 ## `user_profile_educations`
 
@@ -73,4 +76,54 @@
 | `updated_at`      |  datetime | not null                       |
 
 * index on `user_profile_id`
+* `user_profile_id` references `user_profiles`
 
+## `company_profiles`
+
+| column name   | data type | details                        |
+|---------------|:---------:|--------------------------------|
+| `id`            |  integer  | not null, primary key          |
+| `owner_id`       |  integer  | not null, indexed, foreign key |
+| `company_name`  |   string  | not null                       |
+| `tagline`       |   string  | not null                       |
+| `overview`      |    text   | not null                       |
+| `culture`       |    text   | not null                       |
+| `amount_raised` |  integer  | not null                       |
+| `total_rounds`  |  integer  | not null                       |
+| `investors`     |   string  | not null                       |
+| `created_at`    |  datetime | not null                       |
+| `updated_at`    |  datetime | not null                       |
+
+* index on `owner_id`
+* `owner_id` references `users`
+
+## `company_employees`
+
+| column name | data type | details                        |
+|-------------|:---------:|--------------------------------|
+| id          |  integer  | not null, primary key          |
+| employee_id     |  integer  | not null, indexed, foreign key |
+| company_id  |  integer  | not null, indexed, foreign key |
+| created_at  |  datetime | not null                       |
+| updated_at  |  datetime | not null                       |
+
+* index on `employee_id`
+* `employee_id` references `users`
+* index on `company_id`
+* `company_id` references `company_profiles`
+
+## `jobs`
+
+| column name      | data type | details                        |
+|------------------|:---------:|--------------------------------|
+| `id`               |  integer  | not null, primary key          |
+| `owner_id`         |  integer  | not null, indexed, foreign key |
+| `company_id`       |  integer  | not null, indexed, foreign key |
+| `description`      |    text   | not null                       |
+| `location`         |   string  | not null                       |
+| `job_type`         |   string  | not null                       |
+| `salary`           |  integer  | not null                       |
+| `currency_type`    |   string  | not null                       |
+| `years_experience` |  integer  | not null                       |
+| `created_at`       |  datetime | not null                       |
+| `updated_at`       |  datetime | not null                       |
