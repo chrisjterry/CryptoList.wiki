@@ -43,7 +43,7 @@
         achievements: "D1 a cappella team"
       }
     },
-    companyProfiles: {
+    companies: {
       31: {
         id: 31,
         ownerId: 23,
