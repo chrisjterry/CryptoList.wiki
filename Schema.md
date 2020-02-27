@@ -151,26 +151,3 @@
 * `applicant_id` references `users`
 * index on `job_id`
 * `job_id` references `jobs`
-
-## `icos`
-
-| column name     | data type | details                        |
-|-----------------|:---------:|--------------------------------|
-| `id`              |  integer  | not null, primary key          |
-| `owner_id`        |  integer  | not null, indexed, foreign key |
-| `company_id`      |  integer  | not null, indexed, foreign key |
-| `token_name`      |   string  | not null                       |
-| `description`     |   string  | not null                       |
-| `ico_link`        |   string  | not null                       |
-| `whitepaper_link` |   string  | not null                       |
-| `coins_offered`   |  integer  | not null                       |
-| `total_coins`     |  integer  | not null                       |
-| `start_date`      |    date   | not null                       |
-| `end_date`        |    date   | not null                       |
-| `created_at`      |  datetime | not null                       |
-| `updated_at`      |  datetime | not null                       |
-
-* index on `owner_id`
-* `owner_id` references `users`
-* index on `company_id`
-* `company_id` references `companies`
