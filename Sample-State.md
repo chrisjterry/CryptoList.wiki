@@ -84,21 +84,6 @@
         note: "Please hire me I haven't eaten in weeks",
         resumeLink: "cool.com/cool-resumes/9",
       }
-    },
-    icos: {
-      20: {
-        id: 20,
-        ownerId: 8,
-        companyId: 12,
-        tokenName: "Dogecoin",
-        description: "Great investment guaranteed 10x return",
-        icoLink: "coolcoins.com/dogecoin",
-        whitepaperLink: "coolwhitepapers.com/72",
-        coinsOffered: 1000000,
-        totalCoins: 5000000,
-        startDate: 10/10/2020,
-        endDate: 11/11/2020
-      }
     }
   },
   ui: {
