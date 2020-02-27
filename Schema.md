@@ -80,7 +80,7 @@
 * index on `user_profile_id`
 * `user_profile_id` references `user_profiles`
 
-## `company_profiles`
+## `companies`
 
 | column name   | data type | details                        |
 |---------------|:---------:|--------------------------------|
@@ -112,7 +112,7 @@
 * index on `employee_id`
 * `employee_id` references `users`
 * index on `company_id`
-* `company_id` references `company_profiles`
+* `company_id` references `companies`
 
 ## `jobs`
 
@@ -133,7 +133,7 @@
 * index on `owner_id`
 * `owner_id` references `users`
 * index on `company_id`
-* `company_id` references `company_profiles`
+* `company_id` references `companies`
 
 ## `applications`
 
@@ -173,4 +173,4 @@
 * index on `owner_id`
 * `owner_id` references `users`
 * index on `company_id`
-* `company_id` references `company_profiles`
+* `company_id` references `companies`
