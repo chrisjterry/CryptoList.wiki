@@ -22,6 +22,7 @@ CryptoList, an AngelList clone, is a platform that allows users to post and appl
    * Logged in users can view the applications they've received on their job postings
 #### 7. Production README (0.5 days)
 #### Bonus
+   * Users can follow / favorite companies, jobs and possibly other users
    * Users can search for user profiles, company pages and jobs in one search bar
    * Users can post / advertise upcoming ICOs
    * Users can post news articles that will show up on users' main feeds
