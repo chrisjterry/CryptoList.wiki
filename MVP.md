@@ -2,7 +2,7 @@
 CryptoList, an AngelList clone, is a platform that allows users to post and apply for jobs that pay in crypto. Users may create and customize personal and company profiles to attract employers and employees alike.
 
 #### 1. Hosting on Heroku (1 day)
-#### 2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
+#### 2. New account creation, login, and guest/demo login (2 days)
    * Users can sign up, sign in, log out
    * Users can use a demo login to try the site
    * Users can't use certain features without logging in (creating company / profile pages and applying to jobs)
