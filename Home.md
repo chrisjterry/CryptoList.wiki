@@ -3,5 +3,6 @@ Welcome to the CryptoList wiki!
 
 # CrytpoList Design Docs
 
+* [MVP](https://github.com/chrisjterry/CryptoList/wiki/MVP)
 * [Schema](https://github.com/chrisjterry/CryptoList/wiki/Schema)
 * [Sample State](https://github.com/chrisjterry/CryptoList/wiki/Sample-State)
