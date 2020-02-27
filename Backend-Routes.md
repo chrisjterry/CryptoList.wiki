@@ -28,6 +28,7 @@
 ### `company_employees`
 * POST /api/company_employees - create company-employee joins relationship
 ### `jobs`
+* GET /api/jobs- returns a list of jobs that may be filtered
 * GET /api/jobs/:id - returns the job posting and accompanying applications if viewed by the posting's creator
 * POST /api/jobs- create job posting
 * PATCH /api/jobs/:id - edit existing job posting
