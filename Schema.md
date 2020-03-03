@@ -5,6 +5,7 @@
 | column name     | data type | details                   |
 |-----------------|:---------:|---------------------------|
 | `id`              |  integer  | not null, primary key     |
+| `name`            |   string  | not null                  |
 | `email`           |   string  | not null, indexed, unique |
 | `password_digest` |   string  | not null                  |
 | `session_token`   |   string  | not null, indexed, unique |
@@ -20,8 +21,6 @@
 |--------------|:---------:|----------------------------------------|
 | `id`           |  integer  | not null, primary key                  |
 | `user_id`      |  integer  | not null, indexed, unique, foreign key |
-| `first_name`   |   string  | not null                               |
-| `last_name`    |   string  | not null                               |
 | `bio`          |   string  | not null                               |
 | `primary_role` |   string  | not null                               |
 | `location`     |   string  | not null                               |
