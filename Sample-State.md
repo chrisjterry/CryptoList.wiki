@@ -89,9 +89,9 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     form: ["Input field cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { id: 25 }
 }
 ```
