@@ -5,8 +5,7 @@
       1: {
         id: 1,
         userId: 1,
-        firstName: "John",
-        lastName: "Doe",
+        name: "John Doe",
         bio: "Seeking employment as a software engineer",
         primaryRole: "Software Engineering",
         location: "San Francisco, CA",
