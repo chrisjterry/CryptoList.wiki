@@ -21,12 +21,12 @@
 |--------------|:---------:|----------------------------------------|
 | `id`           |  integer  | not null, primary key                  |
 | `user_id`      |  integer  | not null, indexed, unique, foreign key |
-| `bio`          |   string  | not null                               |
-| `primary_role` |   string  | not null                               |
-| `location`     |   string  | not null                               |
-| `about`        |    text   | not null                               |
-| `achievements` |   string  | not null                               |
-| `skills`       |   string  | not null                               |
+| `bio`          |   string  |                                        |
+| `primary_role` |   string  |                                        |
+| `location`     |   string  |                                        |
+| `about`        |    text   |                                        |
+| `achievements` |   string  |                                        |
+| `skills`       |   string  |                                        |
 | `created_at`   |  datetime | not null                               |
 | `updated_at`   |  datetime | not null                               |
 
