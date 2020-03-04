@@ -69,10 +69,6 @@
 | `user_profile_id` |  integer  | not null, indexed, foreign key |
 | `school_name`     |   string  | not null                       |
 | `graduation_year` |  integer  | not null                       |
-| `degree_type`     |   string  |                                |
-| `major`           |   string  |                                |
-| `gpa`             |  integer  |                                |
-| `achievements`    |   string  |                                |
 | `created_at`      |  datetime | not null                       |
 | `updated_at`      |  datetime | not null                       |
 
