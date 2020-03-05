@@ -9,18 +9,18 @@
 ### `session`
 * POST /api/session - log in
 * DELETE /api/session - log out
-### `user_profiles`
-* POST /api/user_profiles - create profile
-* PATCH /api/user_profiles/:id - edit existing profile
-### `user_profile_experiences`
-* POST /api/user_profile_experiences - create profile experience
-* PATCH /api/user_profile_experiences/:id - edit existing profile experience
-### `user_profile_projects`
-* POST /api/user_profile_projects- create profile projects
-* PATCH /api/user_profile_projects/:id - edit existing profile project
-### `user_profile_educations`
-* POST /api/user_profile_educations - create profile education
-* PATCH /api/user_profile_educations/:id - edit existing profile education
+### `profiles`
+* POST /api/profiles - create profile
+* PATCH /api/profiles/:id - edit existing profile
+### `profile_experiences`
+* POST /api/profile_experiences - create profile experience
+* PATCH /api/profile_experiences/:id - edit existing profile experience
+### `profile_projects`
+* POST /api/profile_projects- create profile projects
+* PATCH /api/profile_projects/:id - edit existing profile project
+### `profile_educations`
+* POST /api/profile_educations - create profile education
+* PATCH /api/profile_educations/:id - edit existing profile education
 ### `companies`
 * GET /api/companies/:id - returns the company page if setup and will pull in relevant employee and job information
 * POST /api/companies - create company page
