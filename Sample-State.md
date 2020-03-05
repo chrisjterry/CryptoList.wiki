@@ -1,7 +1,7 @@
 ```
 {
   entities: {
-    userProfiles: {
+    profiles: {
       1: {
         id: 1,
         userId: 1,
@@ -14,32 +14,28 @@
         skills: "Ruby and JavaScript",
       }
     },
-    userProfileExperiences: {
+    profileExperiences: {
       11: {
         id: 11,
-        userProfileId: 4,
+        profileId: 4,
         companyRole: "Senior Software Engineer",        
         companyName: "Bluebird",        
       }
     },
-    userProfileProjects: {
+    profileProjects: {
       10: {
         id: 10,
-        userProfileId: 7,
+        profileId: 7,
         projectTitle: "Fullstack Project",
         projectLink: "example.com/examples/123",
       }
     },
-    userProfileEducations: {
+    profileEducations: {
       24: {
         id: 24,
-        userProfileId: 14,
+        profileId: 14,
         schoolName: "UC Berkeley",
         graduationYear: 2017,
-        degreeType: "PhD",
-        major: "Liberal Arts",
-        gpa: "1.9",
-        achievements: "D1 a cappella team"
       }
     },
     companies: {
