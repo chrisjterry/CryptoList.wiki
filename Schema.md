@@ -15,7 +15,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `user_profiles`
+## `profiles`
 
 | column name  | data type | details                                |
 |--------------|:---------:|----------------------------------------|
@@ -33,47 +33,47 @@
 * index on `user_id, unique: true`
 * `user_id` references `users`
 
-## `user_profile_experiences`
+## `profile_experiences`
 
 | column name     | data type | details                        |
 |-----------------|:---------:|--------------------------------|
 | `id`              |  integer  | not null, primary key          |
-| `user_profile_id` |  integer  | not null, indexed, foreign key |
+| `profile_id` |  integer  | not null, indexed, foreign key |
 | `company_role`    |   string  | not null                       |
 | `company_name`    |   string  | not null                       |
 | `created_at`      |  datetime | not null                       |
 | `updated_at`      |  datetime | not null                       |
 
-* index on `user_profile_id`
-* `user_profile_id` references `user_profiles`
+* index on `profile_id`
+* `profile_id` references `profiles`
 
-## `user_profile_projects`
+## `profile_projects`
 
 | column name     | data type | details                        |
 |-----------------|:---------:|--------------------------------|
 | `id`              |  integer  | not null, primary key          |
-| `user_profile_id` |  integer  | not null, indexed, foreign key |
+| `profile_id` |  integer  | not null, indexed, foreign key |
 | `project_title`   |   string  | not null                       |
 | `project_link`    |   string  | not null                       |
 | `created_at`      |  datetime | not null                       |
 | `updated_at`      |  datetime | not null                       |
 
-* index on `user_profile_id`
-* `user_profile_id` references `user_profiles`
+* index on `profile_id`
+* `profile_id` references `profiles`
 
-## `user_profile_educations`
+## `profile_educations`
 
 | column name     | data type | details                        |
 |-----------------|:---------:|--------------------------------|
 | `id`              |  integer  | not null, primary key          |
-| `user_profile_id` |  integer  | not null, indexed, foreign key |
+| `profile_id` |  integer  | not null, indexed, foreign key |
 | `school_name`     |   string  | not null                       |
 | `graduation_year` |  integer  | not null                       |
 | `created_at`      |  datetime | not null                       |
 | `updated_at`      |  datetime | not null                       |
 
-* index on `user_profile_id`
-* `user_profile_id` references `user_profiles`
+* index on `profile_id`
+* `profile_id` references `profiles`
 
 ## `companies`
 
