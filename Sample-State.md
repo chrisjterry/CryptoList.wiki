@@ -14,7 +14,7 @@
         userId: 1,
         name: "John Doe",
         bio: "Seeking employment as a software engineer",
-        primaryRole: "Software Engineering",
+        role: "Software Engineering",
         location: "San Francisco, CA",
         about: "Relatively recent college graduate & coding enthusiast",
         achievements: "Minimus cum laude, captain of chess team",
