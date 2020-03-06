@@ -1,6 +1,13 @@
 ```
 {
   entities: {
+    users: {
+      1: {
+        id: 1,
+        email: jdoe@aa.io,
+        name: "John Doe",
+      }
+    },
     profiles: {
       1: {
         id: 1,
