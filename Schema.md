@@ -22,11 +22,11 @@
 | `id`           |  integer  | not null, primary key                  |
 | `user_id`      |  integer  | not null, indexed, unique, foreign key |
 | `bio`          |   string  |                                        |
-| `primary_role` |   string  |                                        |
+| `role`         |   string  |                                        |
 | `location`     |   string  |                                        |
 | `about`        |    text   |                                        |
-| `achievements` |   string  |                                        |
-| `skills`       |   string  |                                        |
+| `achievements` |    text   |                                      |
+| `skills`       |    text   |                                      |
 | `created_at`   |  datetime | not null                               |
 | `updated_at`   |  datetime | not null                               |
 
