@@ -3,24 +3,27 @@
 * GET / StaticPagesController#root
 ## API Endpoints
 ### `users`
-* GET /api/users/:id - returns the user's profile page if setup, otherwise will redirect to an error message
 * POST /api/users - sign up
 * PATCH /api/users/:id - updates the user's account information
 ### `session`
 * POST /api/session - log in
 * DELETE /api/session - log out
 ### `profiles`
+* GET /api/profiles/:id - returns the user's profile page
 * POST /api/profiles - create profile
 * PATCH /api/profiles/:id - edit existing profile
 ### `profile_experiences`
 * POST /api/profile_experiences - create profile experience
 * PATCH /api/profile_experiences/:id - edit existing profile experience
+* DELETE /api/profile_experiences/:id - delete a profile experience
 ### `profile_projects`
 * POST /api/profile_projects- create profile projects
 * PATCH /api/profile_projects/:id - edit existing profile project
+* DELETE /api/profile_projects/:id - delete a profile project
 ### `profile_educations`
 * POST /api/profile_educations - create profile education
 * PATCH /api/profile_educations/:id - edit existing profile education
+* DELETE /api/profile_educations/:id - delete a profile education
 ### `companies`
 * GET /api/companies/:id - returns the company page if setup and will pull in relevant employee and job information
 * POST /api/companies - create company page
