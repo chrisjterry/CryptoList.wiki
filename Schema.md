@@ -87,7 +87,6 @@
 | `culture`       |    text   |                                |
 | `amount_raised` |  integer  |                                |
 | `total_rounds`  |  integer  |                                |
-| `investors`     |   string  |                                |
 | `created_at`    |  datetime | not null                       |
 | `updated_at`    |  datetime | not null                       |
 
@@ -106,6 +105,32 @@
 
 * index on `employee_id`
 * `employee_id` references `users`
+* index on `company_id`
+* `company_id` references `companies`
+
+## `company_perks`
+
+| column name | data type | details                        |
+|-------------|:---------:|--------------------------------|
+| `id`          |  integer  | not null, primary key          |
+| `company_id`  |  integer  | not null, indexed, foreign key |
+| `perk_description`  |  string  | not null                 |
+| `created_at`  |  datetime | not null                       |
+| `updated_at`  |  datetime | not null                       |
+
+* index on `company_id`
+* `company_id` references `companies`
+
+## `company_investors`
+
+| column name | data type | details                        |
+|-------------|:---------:|--------------------------------|
+| `id`          |  integer  | not null, primary key          |
+| `company_id`  |  integer  | not null, indexed, foreign key |
+| `investor_name`  |  string  | not null                 |
+| `created_at`  |  datetime | not null                       |
+| `updated_at`  |  datetime | not null                       |
+
 * index on `company_id`
 * `company_id` references `companies`
 
