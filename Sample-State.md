@@ -58,7 +58,6 @@
         culture: "Sell your soul and find out",
         amountRaised: 0,
         totalRounds: 0,
-        investors: "N/A",
       }
     },
     companyEmployees: {
