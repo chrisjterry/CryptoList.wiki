@@ -50,6 +50,9 @@
         id: 31,
         ownerId: 23,
         companyName: "McKinsey & Company",
+        website: "mckinsey.com",
+        location: "New York, NY",
+        headcount: 2309,
         tagline: "THE Firm",
         overview: "Exchange mediocre pay for a lifetime of nepotism",
         culture: "Sell your soul and find out",
@@ -63,6 +66,20 @@
         id: 4,
         employeeId: 17,
         companyId: 5
+      }
+    },
+    companyPerks: {
+      7: {
+        id: 7,
+        perkDescription: 'Free lunches on Fridays',
+        companyId: 19
+      }
+    },
+    companyInvestor: {
+      29: {
+        id: 29,
+        investorName: 'Silversmith Capital',
+        companyId: 3
       }
     },
     jobs: {
