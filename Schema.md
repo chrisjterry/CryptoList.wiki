@@ -80,18 +80,18 @@
 | column name   | data type | details                        |
 |---------------|:---------:|--------------------------------|
 | `id`            |  integer  | not null, primary key          |
-| `owner_id`       |  integer  | not null, indexed, foreign key |
+| `owner_id`       |  integer  | not null, indexed, unique foreign key |
 | `company_name`  |   string  | not null                       |
-| `tagline`       |   string  | not null                       |
-| `overview`      |    text   | not null                       |
-| `culture`       |    text   | not null                       |
-| `amount_raised` |  integer  | not null                       |
-| `total_rounds`  |  integer  | not null                       |
-| `investors`     |   string  | not null                       |
+| `tagline`       |   string  |                                |
+| `overview`      |    text   |                                |
+| `culture`       |    text   |                                |
+| `amount_raised` |  integer  |                                |
+| `total_rounds`  |  integer  |                                |
+| `investors`     |   string  |                                |
 | `created_at`    |  datetime | not null                       |
 | `updated_at`    |  datetime | not null                       |
 
-* index on `owner_id`
+* index on `owner_id, unique: true`
 * `owner_id` references `users`
 
 ## `company_employees`
