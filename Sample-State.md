@@ -7,6 +7,7 @@
         email: jdoe@aa.io,
         name: "John Doe",
         companyName: null,
+        companyId: null,
       }
     },
     profiles: {
