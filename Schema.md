@@ -82,6 +82,9 @@
 | `id`            |  integer  | not null, primary key          |
 | `owner_id`       |  integer  | not null, indexed, unique foreign key |
 | `company_name`  |   string  | not null                       |
+| `website`       |   string  |                                |
+| `location`       |   string  |                                |
+| `headcount`       |   integer |                                |
 | `tagline`       |   string  |                                |
 | `overview`      |    text   |                                |
 | `culture`       |    text   |                                |
