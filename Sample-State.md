@@ -74,7 +74,7 @@
         companyId: 19
       }
     },
-    companyInvestor: {
+    companyInvestors: {
       29: {
         id: 29,
         investorName: 'Silversmith Capital',
