@@ -90,6 +90,7 @@
 | `culture`       |    text   |                                |
 | `amount_raised` |  integer  |                                |
 | `total_rounds`  |  integer  |                                |
+| `valuation`  |  integer  |                                |
 | `created_at`    |  datetime | not null                       |
 | `updated_at`    |  datetime | not null                       |
 
