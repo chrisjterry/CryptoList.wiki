@@ -149,7 +149,7 @@
 | `location`         |   string  | not null                       |
 | `job_type`         |   string  | not null                       |
 | `salary`           |  integer  | not null                       |
-| `currency_type`    |   string  | not null                       |
+| `currency`    |   string  | not null                       |
 | `years_experience` |  integer  | not null                       |
 | `created_at`       |  datetime | not null                       |
 | `updated_at`       |  datetime | not null                       |
