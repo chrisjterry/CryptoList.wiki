@@ -168,7 +168,6 @@
 | `applicant_id` |  integer  | not null, indexed, foreign key |
 | `job_id`       |  integer  | not null, indexed, foreign key |
 | `note`         |    text   | not null                       |
-| `resume_link`  |   string  | not null                       |
 | `created_at`   |  datetime | not null                       |
 | `updated_at`   |  datetime | not null                       |
 
