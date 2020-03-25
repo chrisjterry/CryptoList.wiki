@@ -35,4 +35,5 @@
 * GET /api/jobs/:id - returns the job posting and accompanying applications if viewed by the posting's creator
 * POST /api/jobs- create job posting
 ### `applications`
+* GET /api/applications/:jobId - finds and returns an application based on the jobId and current user
 * POST /api/applications - create a new application
