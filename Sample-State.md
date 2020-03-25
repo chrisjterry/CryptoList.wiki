@@ -104,16 +104,15 @@
         applicantId: 45,
         jobId: 39,
         note: "Please hire me I haven't eaten in weeks",
-        resumeLink: "cool.com/cool-resumes/9",
       }
     }
   },
-  ui: {
-    loading: true/false
-  },
   errors: {
     session: ["Incorrect username/password combination"],
-    form: ["Input field cannot be blank"],
+    profile: ["Input field cannot be blank"],
+    company: [].
+    job: [],
+    application: []
   },
   session: { id: 25 }
 }
