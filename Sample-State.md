@@ -89,6 +89,7 @@
         id: 31,
         ownerId: 42,
         companyId: 53,
+        jobTitle: "Web Developer",
         description: "Entry-level software engineering role",
         location: "Miami, FL",
         jobType: "Full-Time",
