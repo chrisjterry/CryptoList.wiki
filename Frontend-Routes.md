@@ -36,15 +36,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/companies/:companyId/edit`
   - `CompanyForm`
     - `CompanyEmployeesForm`
-* `/companies/:companyId`
+* `/companies/:companyId/show`
   - `CompanyComponent`
     - `CompanyEmployeesComponent`
-* `/jobs`
+* `/jobs/index`
   - `JobIndex`
     - `JobIndexItem`
 * `/jobs/new`
   - `JobForm`
-* `/jobs/:jobId/edit`
-  - `JobForm`
-* `/jobs/:jobId`
+* `/jobs/:jobId/show`
   - `JobComponent`
