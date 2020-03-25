@@ -34,7 +34,5 @@
 * GET /api/jobs- returns a list of jobs that may be filtered
 * GET /api/jobs/:id - returns the job posting and accompanying applications if viewed by the posting's creator
 * POST /api/jobs- create job posting
-* PATCH /api/jobs/:id - edit existing job posting
-* DELETE /api/jobs/:id - edit existing job posting
 ### `applications`
 * POST /api/applications - create a new application
