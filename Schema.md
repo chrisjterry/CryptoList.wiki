@@ -145,6 +145,7 @@
 | `id`               |  integer  | not null, primary key          |
 | `owner_id`         |  integer  | not null, indexed, foreign key |
 | `company_id`       |  integer  | not null, indexed, foreign key |
+| `job_title`      |    string   | not null                       |
 | `description`      |    text   | not null                       |
 | `location`         |   string  | not null                       |
 | `job_type`         |   string  | not null                       |
